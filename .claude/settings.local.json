@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch --all --prune)",
+      "Bash(.specify/scripts/bash/setup-plan.sh --json)",
+      "Bash(.specify/scripts/bash/create-new-feature.sh --json \"Build a Python-based, in-memory console Todo application.\n\nThe application should allow users to:\n- Add todo tasks with title and optional description\n- View all tasks with clear status indicators\n- Update existing tasks\n- Delete tasks by identifier\n- Mark tasks as complete or incomplete\n\nThe goal is to provide a simple, reliable task management experience\nthat serves as the foundation for future phases.\" --number 1 --short-name \"todo-app\")",
+      "Bash(.specify/scripts/bash/update-agent-context.sh claude)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh --json)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh --json --require-tasks --include-tasks)",
+      "Bash(git rev-parse --git-dir)",
+      "Bash(python -m src)",
+      "Bash(python3 -m src)",
+      "Bash(PYTHONPATH=. python3 -m src)",
+      "Bash(timeout 10s bash -c 'echo -e \"\"help\\\\nadd \\\\\"\"Buy groceries\\\\\"\" \\\\\"\"Milk and bread\\\\\"\"\\\\nadd \\\\\"\"Complete project\\\\\"\" \\\\\"\"Finish the todo app\\\\\"\"\\\\nview\\\\ncomplete 1\\\\nview\\\\nquit\"\" | PYTHONPATH=. python3 -m src')",
+      "Bash(ls -la *.py)",
+      "Bash(timeout 10s bash -c 'echo -e \"\"help\\\\nadd \\\\\"\"Learn Python\\\\\"\" \\\\\"\"Complete the tutorial\\\\\"\"\\\\nview\\\\ncomplete 1\\\\nview\\\\nquit\"\" | python3 main.py')",
+      "Bash(timeout 15s bash -c 'echo -e \"\"help\\\\nadd \\\\\"\"Buy groceries\\\\\"\" \\\\\"\"Milk, bread, eggs\\\\\"\"\\\\nadd \\\\\"\"Finish report\\\\\"\" \\\\\"\"Due tomorrow\\\\\"\"\\\\nview\\\\ncomplete 1\\\\nview\\\\nupdate 2 \\\\\"\"Update report\\\\\"\" \\\\\"\"Update due tomorrow\\\\\"\"\\\\nview\\\\ndelete 1\\\\nview\\\\nquit\"\" | python3 main.py')",
+      "Bash(timeout 10s bash -c 'echo -e \"\"add \\\\\"\"Buy groceries\\\\\"\" \\\\\"\"Milk and bread\\\\\"\"\\\\nview\\\\nquit\"\" | python3 main.py')",
+      "Bash(timeout 10s bash -c 'echo -e \"\"help\\\\nadd \\\\\"\"Buy groceries\\\\\"\" \\\\\"\"Milk and bread\\\\\"\"\\\\nview\\\\ncomplete 1\\\\nview\\\\nquit\"\" | python3 main.py')"
+    ]
+  }
+}
